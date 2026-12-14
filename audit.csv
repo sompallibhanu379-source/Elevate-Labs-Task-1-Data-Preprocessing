@@ -1,0 +1,16 @@
+,type,missing,unique_known
+survived,int64,0,2
+pclass,int64,0,3
+sex,object,0,2
+age,float64,177,88
+sibsp,int64,0,7
+parch,int64,0,7
+fare,float64,0,248
+embarked,object,2,3
+class,object,0,3
+who,object,0,3
+adult_male,bool,0,2
+deck,object,688,7
+embark_town,object,2,3
+alive,object,0,2
+alone,bool,0,2
